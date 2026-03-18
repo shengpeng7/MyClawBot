@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "profiles": {
+    "modelstudio:default": {
+      "type": "api_key",
+      "provider": "modelstudio",
+      "key": "sk-sp-d13e18992452409a8c50eef883fc0962"
+    }
+  },
+  "lastGood": {
+    "modelstudio": "modelstudio:default"
+  },
+  "usageStats": {
+    "modelstudio:default": {
+      "errorCount": 0,
+      "lastUsed": 1773845247811
+    }
+  }
+}
