@@ -6,7 +6,7 @@
       "name": "Daily Backup 23:00",
       "enabled": true,
       "createdAtMs": 1773842400000,
-      "updatedAtMs": 1773842400000,
+      "updatedAtMs": 1773940800000,
       "schedule": {
         "kind": "cron",
         "expr": "0 23 * * *",
@@ -19,12 +19,10 @@
         "message": "执行每日备份脚本（23 点）：powershell -ExecutionPolicy Bypass -File C:\\Users\\ZhuanZ1\\.openclaw\\workspace\\scripts\\daily-backup.ps1"
       },
       "delivery": {
-        "mode": "announce",
-        "channel": "feishu",
-        "to": "user:ou_d513724b64ddb4a7d8a80b95d6023cf1"
+        "mode": "announce"
       },
       "state": {
-        "nextRunAtMs": 1773940800000,
+        "nextRunAtMs": 1774027200000,
         "lastRunAtMs": null,
         "lastRunStatus": null,
         "lastStatus": null,
@@ -39,7 +37,7 @@
       "name": "Daily Backup 10:00",
       "enabled": true,
       "createdAtMs": 1773842400000,
-      "updatedAtMs": 1773842400000,
+      "updatedAtMs": 1773940800000,
       "schedule": {
         "kind": "cron",
         "expr": "0 10 * * *",
@@ -52,12 +50,10 @@
         "message": "执行每日备份脚本（10 点）：powershell -ExecutionPolicy Bypass -File C:\\Users\\ZhuanZ1\\.openclaw\\workspace\\scripts\\daily-backup.ps1"
       },
       "delivery": {
-        "mode": "announce",
-        "channel": "feishu",
-        "to": "user:ou_d513724b64ddb4a7d8a80b95d6023cf1"
+        "mode": "announce"
       },
       "state": {
-        "nextRunAtMs": 1773886800000,
+        "nextRunAtMs": 1773973200000,
         "lastRunAtMs": null,
         "lastRunStatus": null,
         "lastStatus": null,
@@ -72,7 +68,7 @@
       "name": "Daily Backup 17:00",
       "enabled": true,
       "createdAtMs": 1773842400000,
-      "updatedAtMs": 1773842400000,
+      "updatedAtMs": 1773940800000,
       "schedule": {
         "kind": "cron",
         "expr": "0 17 * * *",
@@ -85,12 +81,10 @@
         "message": "执行每日备份脚本（17 点）：powershell -ExecutionPolicy Bypass -File C:\\Users\\ZhuanZ1\\.openclaw\\workspace\\scripts\\daily-backup.ps1"
       },
       "delivery": {
-        "mode": "announce",
-        "channel": "feishu",
-        "to": "user:ou_d513724b64ddb4a7d8a80b95d6023cf1"
+        "mode": "announce"
       },
       "state": {
-        "nextRunAtMs": 1773912000000,
+        "nextRunAtMs": 1773998400000,
         "lastRunAtMs": null,
         "lastRunStatus": null,
         "lastStatus": null,
