@@ -1,0 +1,39 @@
+{
+  "totalProcessed": 101,
+  "totalClassified": 101,
+  "categoryStats": {
+    "周报": {
+      "count": 75,
+      "firstSeen": "2026-03-13T06:27:03.667Z",
+      "lastSeen": "2026-03-13T07:18:16.857Z"
+    },
+    "验证码": {
+      "count": 3,
+      "firstSeen": "2026-03-13T06:27:03.667Z",
+      "lastSeen": "2026-03-13T06:27:03.667Z"
+    },
+    "通知": {
+      "count": 16,
+      "firstSeen": "2026-03-13T07:16:28.659Z",
+      "lastSeen": "2026-03-13T07:16:28.659Z"
+    },
+    "AITA": {
+      "count": 1,
+      "firstSeen": "2026-03-13T07:16:28.659Z",
+      "lastSeen": "2026-03-13T07:16:28.659Z"
+    },
+    "MathPro": {
+      "count": 2,
+      "firstSeen": "2026-03-13T07:16:28.659Z",
+      "lastSeen": "2026-03-13T07:16:28.659Z"
+    },
+    "客户合作": {
+      "count": 4,
+      "firstSeen": "2026-03-13T07:16:28.659Z",
+      "lastSeen": "2026-03-13T07:18:16.857Z"
+    }
+  },
+  "firstRun": "2026-03-13T06:27:03.667Z",
+  "lastRun": "2026-03-13T07:18:16.857Z",
+  "runCount": 3
+}
