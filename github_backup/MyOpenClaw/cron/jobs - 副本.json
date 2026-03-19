@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "2202a63f-096b-4e4f-8213-0fd558f013df",
+      "name": "Daily GitHub Backup",
+      "enabled": true,
+      "createdAtMs": 1773632040345,
+      "updatedAtMs": 1773752592574,
+      "schedule": {
+        "kind": "cron",
+        "expr": "8 10 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "备份 OpenClaw 数据到 GitHub"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "user:ou_fd9077918e8c1f3211e4f4992889ab4e"
+      },
+      "state": {
+        "nextRunAtMs": 1773799680000,
+        "lastRunAtMs": 1773752523924,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 68650,
+        "lastError": "Error: LarkClient[default]: appId and appSecret are required",
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1
+      }
+    },
+    {
+      "id": "4d510b83-3ecb-4185-af98-1d22ca425c58",
+      "name": "Daily GitHub Backup Script",
+      "enabled": true,
+      "createdAtMs": 1773632094005,
+      "updatedAtMs": 1773752608314,
+      "schedule": {
+        "kind": "cron",
+        "expr": "8 10 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "执行每日备份脚本：powershell -ExecutionPolicy Bypass -File C:\\Users\\SCJT\\.openclaw\\scripts\\daily-backup.ps1"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "user:ou_fd9077918e8c1f3211e4f4992889ab4e"
+      },
+      "state": {
+        "nextRunAtMs": 1773799680000,
+        "lastRunAtMs": 1773752592574,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 15740,
+        "lastError": "Error: LarkClient[default]: appId and appSecret are required",
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1
+      }
+    },
+    {
+      "id": "1fc3102b-8b3e-4459-8978-0baa264f1df7",
+      "name": "Daily GitHub Backup Script 18:00",
+      "enabled": true,
+      "createdAtMs": 1773632885591,
+      "updatedAtMs": 1773752616212,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 18 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "执行每日备份脚本（18点）：powershell -ExecutionPolicy Bypass -File C:\\Users\\SCJT\\.openclaw\\scripts\\daily-backup.ps1"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "user:ou_fd9077918e8c1f3211e4f4992889ab4e"
+      },
+      "state": {
+        "nextRunAtMs": 1773828000000,
+        "lastRunAtMs": 1773752608314,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 7898,
+        "lastError": "Error: LarkClient[default]: appId and appSecret are required",
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1
+      }
+    }
+  ]
+}
