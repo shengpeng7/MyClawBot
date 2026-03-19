@@ -1,4 +1,8 @@
 {
+  "meta": {
+    "lastTouchedVersion": "2026.3.13",
+    "lastTouchedAt": "2026-03-17T08:33:28.995Z"
+  },
   "wizard": {
     "lastRunAt": "2026-03-17T07:39:28.235Z",
     "lastRunVersion": "2026.3.13",
@@ -172,18 +176,18 @@
         "modelstudio/kimi-k2.5": {}
       },
       "workspace": "C:\\Users\\ZhuanZ1\\.openclaw\\workspace",
+      "memorySearch": {
+        "provider": "local",
+        "local": {
+          "modelPath": "C:\\Users\\ZhuanZ1\\.openclaw\\models\\nomic-embed-text-v1.5.Q8_0.gguf"
+        }
+      },
       "compaction": {
         "mode": "safeguard"
       },
       "maxConcurrent": 4,
       "subagents": {
         "maxConcurrent": 8
-      },
-      "memorySearch": {
-        "provider": "local",
-        "local": {
-          "modelPath": "C:\\Users\\ZhuanZ1\\.openclaw\\models\\nomic-embed-text-v1.5.Q8_0.gguf"
-        }
       }
     }
   },
@@ -192,14 +196,6 @@
     "allow": [
       "*"
     ],
-    "exec": {
-      "host": "gateway",
-      "security": "full",
-      "ask": "off"
-    },
-    "fs": {
-      "workspaceOnly": false
-    },
     "web": {
       "search": {
         "enabled": true,
@@ -208,6 +204,14 @@
           "apiKey": "sk-okZdKiXTjEQSLw1TiTAa7r3kcWLbCZLqPgFNIwnmlKraFlW0"
         }
       }
+    },
+    "exec": {
+      "host": "gateway",
+      "security": "full",
+      "ask": "off"
+    },
+    "fs": {
+      "workspaceOnly": false
     }
   },
   "commands": {
@@ -312,12 +316,29 @@
     },
     "entries": {
       "feishu": {
+        "enabled": false
+      },
+      "openclaw-lark": {
         "enabled": true
       }
-    }
-  },
-  "meta": {
-    "lastTouchedVersion": "2026.3.13",
-    "lastTouchedAt": "2026-03-17T07:39:28.296Z"
+    },
+    "installs": {
+      "openclaw-lark": {
+        "source": "npm",
+        "spec": "@larksuite/openclaw-lark",
+        "installPath": "C:\\Users\\ZhuanZ1\\.openclaw\\extensions\\openclaw-lark",
+        "version": "2026.3.15",
+        "resolvedName": "@larksuite/openclaw-lark",
+        "resolvedVersion": "2026.3.15",
+        "resolvedSpec": "@larksuite/openclaw-lark@2026.3.15",
+        "integrity": "sha512-YGk63CgYG+YDUO2+TxdSPJZA6km52OpqAqf26vZHMUqawEKhiT4bcfD5JHh6VGazjUwRk5Bze1UyVKncc0csBA==",
+        "shasum": "997cb8ee9cf66dcd3a24477cb5f59f5fb1a57fff",
+        "resolvedAt": "2026-03-17T08:33:14.366Z",
+        "installedAt": "2026-03-17T08:33:25.880Z"
+      }
+    },
+    "allow": [
+      "openclaw-lark"
+    ]
   }
 }

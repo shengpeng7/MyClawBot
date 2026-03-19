@@ -1,4 +1,10 @@
 {
+  "wizard": {
+    "lastRunAt": "2026-03-17T07:39:28.235Z",
+    "lastRunVersion": "2026.3.13",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local"
+  },
   "auth": {
     "profiles": {
       "modelstudio:default": {
@@ -165,11 +171,44 @@
         "modelstudio/glm-4.7": {},
         "modelstudio/kimi-k2.5": {}
       },
-      "workspace": "C:\\Users\\ZhuanZ1\\.openclaw\\workspace"
+      "workspace": "C:\\Users\\ZhuanZ1\\.openclaw\\workspace",
+      "compaction": {
+        "mode": "safeguard"
+      },
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      },
+      "memorySearch": {
+        "provider": "local",
+        "local": {
+          "modelPath": "C:\\Users\\ZhuanZ1\\.openclaw\\models\\nomic-embed-text-v1.5.Q8_0.gguf"
+        }
+      }
     }
   },
   "tools": {
-    "profile": "coding"
+    "profile": "full",
+    "allow": [
+      "*"
+    ],
+    "exec": {
+      "host": "gateway",
+      "security": "full",
+      "ask": "off"
+    },
+    "fs": {
+      "workspaceOnly": false
+    },
+    "web": {
+      "search": {
+        "enabled": true,
+        "provider": "kimi",
+        "kimi": {
+          "apiKey": "sk-okZdKiXTjEQSLw1TiTAa7r3kcWLbCZLqPgFNIwnmlKraFlW0"
+        }
+      }
+    }
   },
   "commands": {
     "native": "auto",
@@ -180,14 +219,54 @@
   "session": {
     "dmScope": "per-channel-peer"
   },
+  "hooks": {
+    "internal": {
+      "enabled": true,
+      "entries": {
+        "boot-md": {
+          "enabled": true
+        },
+        "bootstrap-extra-files": {
+          "enabled": true
+        },
+        "command-logger": {
+          "enabled": true
+        },
+        "session-memory": {
+          "enabled": true
+        }
+      }
+    }
+  },
   "channels": {
     "feishu": {
       "enabled": true,
-      "appId": "hr3LuoblgYbtgfDadtE3heGlTzrdqURR",
-      "appSecret": "cli_a92573f921b95cb1",
       "connectionMode": "websocket",
       "domain": "feishu",
-      "groupPolicy": "open"
+      "groupPolicy": "open",
+      "streaming": true,
+      "blockStreaming": true,
+      "defaultAccount": "main",
+      "accounts": {
+        "main": {
+          "appId": "cli_a92573f921b95cb1",
+          "appSecret": "hr3LuoblgYbtgfDadtE3heGlTzrdqURR",
+          "botName": "主机器人",
+          "tools": {
+            "perm": true
+          }
+        },
+        "default": {
+          "dmPolicy": "paring",
+          "groupPolicy": "allowlist",
+          "allowFrom": [
+            "ou_fd9077918e8c1f3211e4f4992889ab4e"
+          ],
+          "groupAllowFrom": [
+            "ou_fd9077918e8c1f3211e4f4992889ab4e"
+          ]
+        }
+      }
     }
   },
   "gateway": {
@@ -214,6 +293,17 @@
       ]
     }
   },
+  "skills": {
+    "install": {
+      "nodeManager": "npm"
+    },
+    "entries": {
+      "tavily": {
+        "enabled": true,
+        "apiKey": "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"
+      }
+    }
+  },
   "plugins": {
     "load": {
       "paths": [
@@ -228,6 +318,6 @@
   },
   "meta": {
     "lastTouchedVersion": "2026.3.13",
-    "lastTouchedAt": "2026-03-17T07:34:42.243Z"
+    "lastTouchedAt": "2026-03-17T07:39:28.296Z"
   }
 }
