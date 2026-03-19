@@ -1,0 +1,163 @@
+{
+  "name": "feishu-alumni-invite",
+  "description": "飞书私董会邀请话语生成技能 - 根据飞书表格中的同学信息和项目方诉求，生成个性化的私董会邀请话语",
+  "version": "1.0.0",
+  "author": "盛鹏",
+  "tools": [
+    {
+      "name": "generate-invite-message",
+      "description": "根据同学信息和项目方诉求生成个性化邀请话语",
+      "input": {
+        "type": "object",
+        "properties": {
+          "student_name": {
+            "type": "string",
+            "description": "同学姓名"
+          },
+          "student_gender": {
+            "type": "string",
+            "enum": ["male", "female"],
+            "description": "同学生别（用于确定师兄/师姐称呼）"
+          },
+          "company": {
+            "type": "string",
+            "description": "同学公司名称"
+          },
+          "position": {
+            "type": "string",
+            "description": "同学职位"
+          },
+          "match_reason": {
+            "type": "string",
+            "description": "匹配理由（从表格打分理由中提取）"
+          },
+          "project_owner_name": {
+            "type": "string",
+            "description": "项目方姓名"
+          },
+          "project_owner_background": {
+            "type": "string",
+            "description": "项目方背景介绍"
+          },
+          "requirements": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {"type": "string"},
+                "description": {"type": "string"}
+              }
+            },
+            "description": "项目方诉求列表（通常 3 个）"
+          },
+          "event_time": {
+            "type": "string",
+            "description": "活动时间"
+          },
+          "event_location": {
+            "type": "string",
+            "description": "活动地点"
+          },
+          "event_scale": {
+            "type": "string",
+            "description": "活动规模（如 10-15 人）"
+          },
+          "inviter_name": {
+            "type": "string",
+            "description": "邀请人姓名"
+          }
+        },
+        "required": [
+          "student_name",
+          "student_gender",
+          "match_reason",
+          "project_owner_name",
+          "project_owner_background",
+          "requirements",
+          "event_time",
+          "event_location",
+          "inviter_name"
+        ]
+      },
+      "output": {
+        "type": "string",
+        "description": "生成的邀请话语"
+      }
+    },
+    {
+      "name": "batch-generate-invites",
+      "description": "批量生成多位同学的邀请话语",
+      "input": {
+        "type": "object",
+        "properties": {
+          "spreadsheet_url": {
+            "type": "string",
+            "description": "飞书表格 URL"
+          },
+          "filter_affinity": {
+            "type": "array",
+            "items": {"type": "number"},
+            "description": "筛选契合度（如 [1, 2]）"
+          },
+          "project_owner_info": {
+            "type": "object",
+            "description": "项目方信息"
+          },
+          "event_info": {
+            "type": "object",
+            "description": "活动信息"
+          },
+          "inviter_name": {
+            "type": "string",
+            "description": "邀请人姓名"
+          }
+        },
+        "required": [
+          "spreadsheet_url",
+          "project_owner_info",
+          "event_info",
+          "inviter_name"
+        ]
+      },
+      "output": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "student_name": {"type": "string"},
+            "invite_message": {"type": "string"}
+          }
+        }
+      }
+    }
+  ],
+  "usage": {
+    "examples": [
+      {
+        "name": "生成单个邀请话语",
+        "command": "generate-invite-message",
+        "input": {
+          "student_name": "孙良泽",
+          "student_gender": "male",
+          "company": "上海灵娃智能科技有限公司",
+          "position": "董事总经理",
+          "match_reason": "负责自主 PaaS 底层开发平台的系统性升级，还有应用软件系统产品化",
+          "project_owner_name": "王丽萍师姐",
+          "project_owner_background": "上海丽业光电的董事长，25 年光影艺术行业经验，做过很多国家级地标级灯光项目（比如一大会址纪念馆、水立方灯光秀、世博源阳光谷等）",
+          "requirements": [
+            {"name": "树的光影标品", "description": "想把树的光影项目做成标准化产品，一个项目小几十万"},
+            {"name": "户外大屏自助投放", "description": "她在世博公园有个户外艺术灯光大屏（上千万投资），想尝试自助下单投广告的模式给小微企业和个人"},
+            {"name": "估值拉投资", "description": "这两个项目怎么估值、怎么拉投资"}
+          ],
+          "event_time": "这周六下午（3 月 22 日）14:30-17:30",
+          "event_location": "徐汇汇金百货附近",
+          "event_scale": "10-15 个",
+          "inviter_name": "盛鹏"
+        }
+      }
+    ]
+  },
+  "tags": ["飞书", "私董会", "邀请", "校友", "活动"],
+  "created_at": "2026-03-18",
+  "updated_at": "2026-03-18"
+}
