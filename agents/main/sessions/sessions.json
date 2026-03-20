@@ -9263,7 +9263,20 @@
         ]
       }
     },
-    "contextTokens": 202752
+    "contextTokens": 202752,
+    "abortedLastRun": false,
+    "chatType": "direct",
+    "deliveryContext": {
+      "to": "heartbeat"
+    },
+    "lastTo": "heartbeat",
+    "origin": {
+      "label": "heartbeat",
+      "provider": "heartbeat",
+      "from": "heartbeat",
+      "to": "heartbeat"
+    },
+    "sessionFile": "C:\\Users\\ZhuanZ1\\.openclaw\\agents\\main\\sessions\\4105e78a-71a4-442c-93ee-bcff0df46960.jsonl"
   },
   "agent:main:cron:b370e796-3706-48c3-8947-f058e1b661cd:run:01d3c03c-8aad-4674-ac02-17f403f92152": {
     "sessionId": "01d3c03c-8aad-4674-ac02-17f403f92152",
