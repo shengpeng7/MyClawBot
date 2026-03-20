@@ -1,7 +1,7 @@
 {
   "agent:main:main": {
     "sessionId": "e8625e73-2c11-4e27-8c47-b6c5d0da6cba",
-    "updatedAt": 1773997332774,
+    "updatedAt": 1773997365998,
     "systemSent": true,
     "abortedLastRun": false,
     "chatType": "direct",
@@ -820,7 +820,7 @@
     "contextTokens": 202752,
     "systemPromptReport": {
       "source": "run",
-      "generatedAt": 1773995533383,
+      "generatedAt": 1773997333248,
       "sessionId": "e8625e73-2c11-4e27-8c47-b6c5d0da6cba",
       "sessionKey": "agent:main:main",
       "provider": "modelstudio",
@@ -840,8 +840,8 @@
         "sandboxed": false
       },
       "systemPrompt": {
-        "chars": 63313,
-        "projectContextChars": 15567,
+        "chars": 63962,
+        "projectContextChars": 16216,
         "nonProjectContextChars": 47746
       },
       "injectedWorkspaceFiles": [
@@ -899,6 +899,12 @@
           "missing": true,
           "rawChars": 0,
           "injectedChars": 72,
+          "truncated": false
+        },
+        {
+          "path": "SELF_IMPROVEMENT_REMINDER.md",
+          "rawChars": 616,
+          "injectedChars": 616,
           "truncated": false
         },
         {
