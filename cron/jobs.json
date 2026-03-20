@@ -6,7 +6,7 @@
       "name": "MyClawBot Full Backup",
       "enabled": true,
       "createdAtMs": 1773939688301,
-      "updatedAtMs": 1773939688301,
+      "updatedAtMs": 1773954244749,
       "schedule": {
         "kind": "every",
         "everyMs": 14400000,
@@ -23,8 +23,14 @@
         "channel": "last"
       },
       "state": {
-        "nextRunAtMs": 1773954088301,
-        "runningAtMs": 1773954088307
+        "nextRunAtMs": 1773968488315,
+        "lastRunAtMs": 1773954088315,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 156434,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1,
+        "runningAtMs": 1773968488320
       }
     }
   ]

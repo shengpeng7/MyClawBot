@@ -19,7 +19,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 1000000,
-          "maxTokens": 65536
+          "maxTokens": 65536,
+          "api": "openai-completions"
         },
         {
           "id": "qwen3-max-2026-01-23",
@@ -35,7 +36,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 262144,
-          "maxTokens": 65536
+          "maxTokens": 65536,
+          "api": "openai-completions"
         },
         {
           "id": "qwen3-coder-next",
@@ -51,7 +53,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 262144,
-          "maxTokens": 65536
+          "maxTokens": 65536,
+          "api": "openai-completions"
         },
         {
           "id": "qwen3-coder-plus",
@@ -67,7 +70,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 1000000,
-          "maxTokens": 65536
+          "maxTokens": 65536,
+          "api": "openai-completions"
         },
         {
           "id": "MiniMax-M2.5",
@@ -83,7 +87,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 1000000,
-          "maxTokens": 65536
+          "maxTokens": 65536,
+          "api": "openai-completions"
         },
         {
           "id": "glm-5",
@@ -99,7 +104,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 202752,
-          "maxTokens": 16384
+          "maxTokens": 16384,
+          "api": "openai-completions"
         },
         {
           "id": "glm-4.7",
@@ -115,7 +121,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 202752,
-          "maxTokens": 16384
+          "maxTokens": 16384,
+          "api": "openai-completions"
         },
         {
           "id": "kimi-k2.5",
@@ -132,7 +139,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 262144,
-          "maxTokens": 32768
+          "maxTokens": 32768,
+          "api": "openai-completions"
         }
       ],
       "apiKey": "sk-sp-d13e18992452409a8c50eef883fc0962"
@@ -156,7 +164,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 200000,
-          "maxTokens": 8192
+          "maxTokens": 8192,
+          "api": "anthropic-messages"
         },
         {
           "id": "MiniMax-M2.5-highspeed",
@@ -172,7 +181,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 200000,
-          "maxTokens": 8192
+          "maxTokens": 8192,
+          "api": "anthropic-messages"
         },
         {
           "id": "MiniMax-M2.5-Lightning",
@@ -188,7 +198,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 200000,
-          "maxTokens": 8192
+          "maxTokens": 8192,
+          "api": "anthropic-messages"
         },
         {
           "id": "MiniMax-VL-01",
