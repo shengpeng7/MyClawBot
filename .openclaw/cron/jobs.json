@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "b370e796-3706-48c3-8947-f058e1b661cd",
+      "name": "MyClawBot Full Backup",
+      "enabled": true,
+      "createdAtMs": 1773939688301,
+      "updatedAtMs": 1774011759186,
+      "schedule": {
+        "kind": "every",
+        "everyMs": 14400000,
+        "anchorMs": 1773939688301
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "完整备份 .openclaw 到 shengpeng7/MyClawBot"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "last"
+      },
+      "state": {
+        "nextRunAtMs": 1774026088371,
+        "lastRunAtMs": 1774011688371,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 70815,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 5,
+        "runningAtMs": 1774102568066
+      }
+    }
+  ]
+}

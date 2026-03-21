@@ -1,0 +1,78 @@
+# 敏感信息（排除）
+credentials/
+identity/
+feishu/
+devices/
+delivery-queue/
+completions/
+canvas/
+
+# Agent 运行时状态（排除）
+agents/*/agent/auth-profiles.json
+agents/*/sessions/*.jsonl
+agents/*/sessions/*.lock
+agents/*/sessions/*.reset.*
+agents/*/sessions/*.deleted.*
+agents/main/sessions/sessions.json
+
+# 运行时文件（排除）
+*.log
+exec-approvals.json
+update-check.json
+
+# 备份文件（排除）
+*.bak
+.backup-temp/
+
+# 依赖（排除）
+node_modules/
+
+# 临时文件（排除）
+temp/
+*.tmp
+~$*.xlsx
+
+# Python cache（排除）
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Python virtual environments（排除）
+venv/
+env/
+.env
+
+# IDE（排除）
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS（排除）
+.DS_Store
+Thumbs.db
+
+# Build outputs（排除）
+dist/
+build/
+
+# 媒体文件（排除）
+media/
+models/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.mp4
+*.mov
+*.avi
+
+# Memory 数据库（排除，只保留文本记忆）
+memory/main.sqlite
+memory/main.sqlite-shm
+memory/main.sqlite-wal
+
+# Workspace 子模块（单独管理）
+workspace/
