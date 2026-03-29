@@ -1,0 +1,21 @@
+{
+  "lastBackup": "2026-03-29T17:00:15+08:00",
+  "lastBackupTime": "17:00",
+  "scheduledTimes": ["00:00", "10:00", "17:00"],
+  "timezone": "Asia/Shanghai",
+  "status": "partial",
+  "backupCount": 9,
+  "warnings": [
+    "Git author identity not configured globally",
+    "Temporary folder cleanup failed (locked)",
+    "00:00 backup: commit skipped due to missing git author identity",
+    "10:00 backup: commit skipped due to missing git author identity",
+    "17:00 backup: commit skipped due to missing git author identity",
+    "00:00 backup (Mar 28): commit skipped due to missing git author identity",
+    "10:00 backup (Mar 28): commit skipped due to missing git author identity",
+    "17:00 backup (Mar 28): commit skipped due to missing git author identity",
+    "00:00 backup (Mar 29): commit skipped due to missing git author identity",
+    "10:00 backup (Mar 29): commit skipped due to missing git author identity",
+    "17:00 backup (Mar 29): commit skipped due to missing git author identity"
+  ]
+}

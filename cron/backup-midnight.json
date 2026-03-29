@@ -1,0 +1,8 @@
+{
+  "id": "backup-midnight",
+  "name": "OpenClaw 备份 - 午夜",
+  "schedule": "0 0 * * *",
+  "timezone": "Asia/Shanghai",
+  "command": "powershell -ExecutionPolicy Bypass -File C:\\Users\\ZhuanZ1\\.openclaw\\scripts\\backup-to-github.ps1",
+  "enabled": true
+}

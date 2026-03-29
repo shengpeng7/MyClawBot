@@ -12,6 +12,11 @@
       "access": "sk-cp-qDxuQCuIMQxhHoUn78vaxgbvBPVWrx6BnyRzjrNUMH3fAXIooTKImFKQNE0PZTuvggmQcBdepu0WsHs-y4Ix-6TlIaNktQm-Z9adwUa9wOU4_nw-H_nD2DM",
       "refresh": "V7q8WZQCo4I7GEbsFHK9NanezG9ZGD4ZOvyJdrC6kRQ=",
       "expires": 1805480688534
+    },
+    "volcengine:default": {
+      "type": "api_key",
+      "provider": "volcengine",
+      "key": "c0013b73-e12d-4a53-b513-29a8f41a8123"
     }
   },
   "lastGood": {
@@ -21,11 +26,11 @@
   "usageStats": {
     "modelstudio:default": {
       "errorCount": 0,
-      "lastUsed": 1774010150057
+      "lastUsed": 1774457638990
     },
     "minimax-portal:default": {
       "errorCount": 0,
-      "lastUsed": 1773946592783
+      "lastUsed": 1774792900894
     }
   }
 }
